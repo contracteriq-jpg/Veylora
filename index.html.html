@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veylora — Digital presence for places with a point of view</title>
+<meta name="description" content="Distinctive, mobile-first websites for independent restaurants. Veylora — thoughtful digital presence for hospitality.">
+<meta name="theme-color" content="#f4f0e8">
+<meta property="og:title" content="Veylora — Digital presence for places with a point of view">
+<meta property="og:description" content="Distinctive digital homes for independent restaurants.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#eeeae1;--paper:#f6f3ec;--ink:#211e1a;--muted:#827b70;--red:#783d32;--line:rgba(33,30,26,.2);--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.shell{width:min(1320px,calc(100% - 88px));margin:auto}
+header{height:94px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font:600 25px var(--serif);letter-spacing:.17em}.logo span{color:var(--red)}.nav{display:flex;align-items:center;gap:38px;font-size:10px;letter-spacing:.14em;text-transform:uppercase}.nav a{transition:opacity .2s}.nav a:hover{opacity:.55}.nav .contact-link{border:1px solid var(--ink);padding:14px 19px}
+.hero{padding:68px 0 76px}.hero-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}.kicker{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}.hero-index{font:italic 13px var(--serif);color:var(--muted)}.hero h1{font:500 clamp(62px,9.3vw,132px)/.91 var(--serif);letter-spacing:-.065em;margin:0;max-width:1120px}.hero h1 em{color:var(--red);font-weight:500}.hero-bottom{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:30px;margin-top:38px}.hero-copy{max-width:420px;font-size:14px;line-height:1.8;color:#625d55}.hero-actions{display:flex;justify-content:flex-end;align-items:center;gap:26px}.button{display:inline-flex;align-items:center;gap:22px;background:var(--red);color:#fffaf1;padding:17px 21px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;transition:transform .2s,background .2s}.button:hover{transform:translateY(-3px);background:#5d2e26}.text-link{font-size:9px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding:0 0 7px}
+.hero-image{height:min(66vw,690px);min-height:440px;position:relative;overflow:hidden;background:#b7aa98}.hero-image{background:linear-gradient(135deg,#49362d,#a78b70 48%,#d5c2a4)}.hero-image img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72) contrast(1.04)}.hero-image.image-failed:before{content:"A PLACE TO GATHER";position:absolute;inset:0;display:grid;place-items:center;color:#fff9;font:italic clamp(32px,7vw,92px) var(--serif);letter-spacing:.04em;text-shadow:0 8px 30px #0005}.image-caption{position:absolute;bottom:25px;left:28px;color:white;font-size:9px;letter-spacing:.18em;text-transform:uppercase;text-shadow:0 1px 8px #0008}.image-stamp{position:absolute;right:25px;top:25px;width:94px;height:94px;border:1px solid #fff9;border-radius:50%;display:grid;place-items:center;color:white;text-align:center;font:italic 14px/1.2 var(--serif);transform:rotate(10deg)}
+.intro{padding:125px 0 130px;display:grid;grid-template-columns:.75fr 1.25fr;gap:8vw;border-bottom:1px solid var(--line)}.section-tag{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}.intro h2{font:500 clamp(38px,5vw,66px)/1.1 var(--serif);letter-spacing:-.04em;margin:0;max-width:760px}.intro h2 em{color:var(--red)}.intro-aside{margin-top:30px;color:var(--muted);font-size:12px;line-height:1.8;max-width:260px}
+.work{padding:110px 0 120px}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:48px}.section-heading h2{font:500 clamp(42px,5vw,68px)/1 var(--serif);letter-spacing:-.045em;margin:13px 0 0}.section-heading p{font-size:12px;line-height:1.7;color:var(--muted);max-width:265px;margin:0 0 4px}.case-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:22px;align-items:start}.case:first-child{margin-top:0}.case:nth-child(2){margin-top:115px}.case-photo{position:relative;overflow:hidden;background:linear-gradient(135deg,#8b7765,#d1c2ae 55%,#665348)}.case-photo.image-failed:before{content:"THE ART OF DINING";position:absolute;inset:0;display:grid;place-items:center;color:#fff9;font:italic clamp(22px,3vw,40px) var(--serif);letter-spacing:.04em}.case:first-child .case-photo{height:560px}.case:nth-child(2) .case-photo{height:430px}.case-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s;filter:saturate(.75)}.case:hover img{transform:scale(1.035)}.hero-image,.case-photo,.offer-card,.social-card{transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}.hero-image{box-shadow:0 28px 70px #211e1a20;perspective:1200px}.hero-image:hover{transform:perspective(1200px) rotateX(1.2deg) rotateY(-1.2deg) translateY(-5px);box-shadow:0 38px 90px #211e1a2b}.case-photo{box-shadow:0 18px 42px #211e1a17}.case:hover .case-photo{transform:perspective(1000px) rotateY(-1.5deg) rotateX(1deg) translateY(-5px);box-shadow:0 28px 60px #211e1a26}.image-stamp{box-shadow:0 10px 30px #0003;backdrop-filter:blur(5px)}.case-meta{display:flex;justify-content:space-between;align-items:start;padding-top:17px;border-top:1px solid var(--line);margin-top:13px}.case-name{font:500 25px var(--serif)}.case-type{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);padding-top:7px}.concept-note{font-size:9px;color:var(--muted);margin-top:28px;letter-spacing:.05em}
+.services{background:var(--ink);color:var(--paper);padding:110px 0 120px}.services-head{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end;margin-bottom:65px}.services h2{font:500 clamp(43px,5vw,70px)/1.02 var(--serif);letter-spacing:-.04em;margin:14px 0 0}.services-head p{color:#bdb6aa;font-size:12px;line-height:1.9;max-width:380px;margin:0 0 5px}.service-list{border-top:1px solid #ffffff35}.service-row{display:grid;grid-template-columns:70px 1fr 1fr 30px;gap:22px;align-items:center;padding:27px 0;border-bottom:1px solid #ffffff35}.service-no{font:italic 14px var(--serif);color:#bca28e}.service-row h3{font:500 27px var(--serif);margin:0}.service-row p{font-size:11px;line-height:1.7;color:#bdb6aa;max-width:340px}.service-arrow{font-size:19px;color:#c8a99a}
+.process{padding:115px 0 120px}.process-top{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}.process h2{font:500 clamp(43px,5vw,68px)/1 var(--serif);letter-spacing:-.045em;margin:14px 0 0}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}.step{padding:22px 20px 0 0}.step+.step{padding-left:22px;border-left:1px solid var(--line)}.step-num{font:italic 14px var(--serif);color:var(--red)}.step h3{font:500 23px var(--serif);margin:30px 0 12px}.step p{font-size:11px;line-height:1.8;color:var(--muted);max-width:220px}
+.offer{background:#dcded2;padding:105px 0}.offer-grid{display:grid;grid-template-columns:1fr .75fr;gap:10vw;align-items:center}.offer h2{font:500 clamp(43px,5.5vw,73px)/.99 var(--serif);letter-spacing:-.05em;margin:17px 0 20px}.offer h2 em{color:var(--red)}.offer-copy{font-size:12px;line-height:1.8;color:#66685f;max-width:410px}.offer-card{background:var(--paper);padding:34px 36px;box-shadow:0 18px 60px #25271c12}.offer-card-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:19px}.offer-card h3{font:500 23px var(--serif);margin:0}.offer-card .price{font:500 48px var(--serif);margin:26px 0 2px}.offer-card .price span{font:10px var(--sans);color:var(--muted)}.offer-card ul{padding:17px 0 20px 17px;margin:0;border-bottom:1px solid var(--line);font-size:11px;line-height:2.25;color:#5e5b53}.offer-card .button{width:100%;justify-content:space-between;margin-top:22px}.disclaimer{font-size:9px;line-height:1.6;color:var(--muted);margin:13px 0 0}
+.contact{padding:115px 0 90px}.contact-inner{display:grid;grid-template-columns:1fr .7fr;gap:60px;align-items:end}.contact h2{font:500 clamp(48px,7vw,88px)/.94 var(--serif);letter-spacing:-.06em;margin:17px 0 0;max-width:850px}.contact h2 em{color:var(--red)}.contact-right p{font-size:12px;line-height:1.8;color:var(--muted);max-width:310px;margin:0 0 24px}.footer{border-top:1px solid var(--line);padding:25px 0 35px;display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:9px;letter-spacing:.13em;text-transform:uppercase}.footer .logo{color:var(--ink);font-size:18px}
+@media(max-width:760px){.shell{width:calc(100% - 38px)}header{height:74px}.nav{gap:14px}.nav a:not(.contact-link){display:none}.nav .contact-link{padding:12px;font-size:8px}.hero{padding:52px 0 45px}.hero-top{margin-bottom:20px}.hero h1{font-size:clamp(58px,15vw,94px)}.hero-bottom{grid-template-columns:1fr;gap:22px;margin-top:26px}.hero-actions{justify-content:flex-start;flex-wrap:wrap}.hero-image{height:520px;min-height:0}.intro{padding:80px 0;grid-template-columns:1fr;gap:27px}.intro-aside{margin-top:0}.work{padding:78px 0}.section-heading{display:block}.section-heading p{margin-top:18px}.case-grid{grid-template-columns:1fr;gap:42px}.case:nth-child(2){margin-top:0}.case:first-child .case-photo,.case:nth-child(2) .case-photo{height:420px}.services{padding:78px 0}.services-head{grid-template-columns:1fr;gap:20px;margin-bottom:38px}.service-row{grid-template-columns:35px 1fr 20px;gap:12px;padding:22px 0}.service-row h3{font-size:22px}.service-row p{grid-column:2/3;margin:0}.service-arrow{grid-column:3;grid-row:1}.process{padding:80px 0}.process-top{display:block;margin-bottom:38px}.process-grid{grid-template-columns:1fr 1fr;row-gap:28px}.step+.step{padding-left:14px}.step h3{margin-top:20px}.offer{padding:78px 0}.offer-grid{grid-template-columns:1fr;gap:35px}.offer-card{padding:27px 24px}.contact{padding:80px 0 65px}.contact-inner{grid-template-columns:1fr;gap:28px}.footer{gap:15px;flex-wrap:wrap}.footer>span:nth-child(2){display:none}}
+
+.social-section{background:#e7e1d7;padding:110px 0 115px;overflow:hidden}.social-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;align-items:center;perspective:1400px}.social-card{aspect-ratio:4/5;position:relative;overflow:hidden;padding:25px;box-shadow:0 22px 50px #211e1a20;display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}.social-card:nth-child(1){transform:rotateY(7deg) rotateZ(-2deg) translateY(10px)}.social-card:nth-child(2){transform:translateY(-8px) rotateX(2deg);z-index:2}.social-card:nth-child(3){transform:rotateY(-7deg) rotateZ(2deg) translateY(10px)}.social-card:hover{transform:translateY(-12px) rotateX(0) rotateY(0) rotateZ(0) scale(1.025);box-shadow:0 35px 70px #211e1a35}.social-dark{background:#29251f;color:#f6f1e8}.social-light{background:#d5d2c5;color:#29251f}.social-red{background:#783d32;color:#fff4e9}.social-brand,.social-foot{font-size:8px;letter-spacing:.16em;display:flex;justify-content:space-between;position:relative;z-index:3}.social-brand{font-weight:600}.social-brand span{color:#c99e8b}.social-copy{position:relative;z-index:3}.social-copy>span{font-size:8px;letter-spacing:.2em}.social-copy h3{font:500 clamp(34px,4vw,58px)/.96 var(--serif);letter-spacing:-.05em;margin:17px 0}.social-copy h3 em{color:#783d32}.social-dark .social-copy h3 em{color:#d8ad96}.social-copy p{font-size:10px;line-height:1.7;max-width:180px;opacity:.75}.social-copy a{display:inline-block;border-bottom:1px solid #fff8;padding-bottom:7px;font-size:8px;letter-spacing:.14em;margin-top:15px}.dish-one{position:absolute;width:74%;aspect-ratio:1;border-radius:50%;right:-14%;top:17%;background:radial-gradient(circle at 48% 45%,#d9b98e 0 24%,#876447 25% 34%,#d9c7ad 35% 48%,#5a493c 49% 52%,transparent 53%),radial-gradient(circle at 40% 40%,#fff8 0 2%,transparent 3%);filter:drop-shadow(0 18px 18px #0006);transform:rotate(-18deg)}.social-plate{position:absolute;width:65%;aspect-ratio:1;border-radius:50%;right:-16%;top:23%;background:radial-gradient(circle,#f0e9d9 0 34%,#a7a18e 35% 39%,#e9e2d3 40% 58%,#b4ac9b 59% 62%,transparent 63%);box-shadow:0 20px 40px #29251f25}.social-plate span{position:absolute;left:43%;top:40%;font-size:48px;color:#783d32}.social-orbit{position:absolute;width:75%;aspect-ratio:1;border:1px solid #f8e7d5aa;border-radius:50%;right:-22%;top:20%;box-shadow:0 0 0 22px #ffffff0b,0 0 0 44px #ffffff08;transform:rotate(-20deg)}.social-foot{opacity:.75;border-top:1px solid currentColor;padding-top:12px}
+
+@media(max-width:760px){.social-section{padding:78px 0}.social-grid{grid-template-columns:1fr;gap:28px;max-width:420px;margin:auto}.social-card:nth-child(n){transform:none}.social-card:hover{transform:translateY(-5px) scale(1.01)}.social-copy h3{font-size:52px}.nav a:nth-child(4){display:none}}
+
+/* Veylora signature depth system */
+:root{--shadow-deep:0 38px 90px rgba(31,24,18,.22);--ease-out:cubic-bezier(.18,.72,.22,1)}
+::selection{background:#783d32;color:#fffaf1}
+.hero-stage{isolation:isolate;perspective:1600px;transform-style:preserve-3d;border:1px solid #fff8}
+.hero-stage:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(20,14,10,.16),transparent 35%,transparent 68%,rgba(20,14,10,.2));z-index:1}
+.hero-stage>img{transition:transform 1.2s var(--ease-out),filter 1.2s;transform:scale(1.035);will-change:transform}
+.hero-stage:hover>img{transform:scale(1.075) translateZ(-22px);filter:saturate(.86) contrast(1.07)}
+.hero-depth{position:absolute;inset:18px;z-index:2;border:1px solid rgba(255,255,255,.24);pointer-events:none;transform:translateZ(26px);box-shadow:inset 0 0 90px rgba(0,0,0,.13)}
+.hero-float{position:absolute;z-index:3;color:#fff;font-size:8px;line-height:1.65;letter-spacing:.19em;text-shadow:0 2px 12px #0008;pointer-events:none}
+.hero-float-top{top:38px;left:40px;padding:14px 17px;border:1px solid #ffffff70;background:#ffffff13;backdrop-filter:blur(12px);transform:translateZ(60px) rotate(-3deg);box-shadow:0 14px 34px #0002}
+.hero-float-top span{font-size:19px;margin-left:9px}
+.hero-float-bottom{right:34px;bottom:38px;display:flex;align-items:center;gap:13px;padding:13px 16px;background:rgba(29,24,20,.43);backdrop-filter:blur(14px);border:1px solid #ffffff50;transform:translateZ(78px) rotate(2deg);box-shadow:0 18px 42px #0003}
+.hero-float-bottom b{font:italic 13px var(--serif);margin-left:13px}
+.float-dot{width:7px;height:7px;border-radius:50%;background:#d7b49d;box-shadow:0 0 0 5px #d7b49d35}
+.image-stamp{transform:translateZ(90px) rotate(10deg);transition:transform .5s var(--ease-out),background .5s}
+.hero-stage:hover .image-stamp{transform:translateZ(110px) rotate(0deg) scale(1.06);background:#ffffff18}
+.case-depth{isolation:isolate;perspective:1000px;transform-style:preserve-3d}
+.case-depth img{transition:transform .9s var(--ease-out),filter .9s}
+.case:hover .case-depth img{transform:scale(1.065) translateZ(-20px);filter:saturate(.9) contrast(1.04)}
+.case-overline,.case-corner{position:absolute;z-index:2;color:#fff;font-size:8px;letter-spacing:.18em;text-shadow:0 2px 10px #0008;pointer-events:none}
+.case-overline{top:22px;left:22px;padding:10px 12px;background:#211e1a66;backdrop-filter:blur(10px);border:1px solid #ffffff4d}
+.case-corner{right:20px;top:16px;font-size:22px;transform:translateZ(35px)}
+.case-depth:after{content:"";position:absolute;inset:0;border:1px solid #ffffff30;pointer-events:none;z-index:1}
+.offer-card{position:relative;transform:perspective(1200px) rotateY(-3deg) rotateX(1deg);box-shadow:0 32px 80px #25271c20,0 4px 10px #25271c0c;transition:transform .5s var(--ease-out),box-shadow .5s}
+.offer-card:before{content:"";position:absolute;inset:9px;border:1px solid #783d3222;pointer-events:none}
+.offer-card:hover{transform:perspective(1200px) rotateY(0) rotateX(0) translateY(-8px);box-shadow:0 42px 90px #25271c2b}
+.offer-card .price{letter-spacing:-.06em}
+.offer-card .button{box-shadow:0 9px 20px #783d3235}
+.social-card{backface-visibility:hidden;will-change:transform}
+.social-card:after{content:"";position:absolute;inset:9px;border:1px solid #ffffff30;pointer-events:none;z-index:4}
+.social-light:after{border-color:#29251f25}
+.social-pill{font:7px var(--sans)!important;letter-spacing:.14em!important;border:1px solid currentColor;padding:5px 7px;opacity:.72}
+.social-dish,.social-plate,.social-orbit{transition:transform .8s var(--ease-out)}
+.social-card:hover .dish-one{transform:rotate(-10deg) scale(1.08) translateZ(30px)}
+.social-card:hover .social-plate{transform:rotate(9deg) scale(1.07) translateZ(25px)}
+.social-card:hover .social-orbit{transform:rotate(-8deg) scale(1.07)}
+.button{box-shadow:0 8px 20px #783d3225}
+.button:focus-visible,.nav a:focus-visible,.text-link:focus-visible{outline:2px solid var(--red);outline-offset:5px}
+.reveal-ready .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
+.reveal-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:760px){.hero-float-top{top:16px;left:16px}.hero-float-bottom{right:14px;bottom:16px}.hero-depth{inset:9px}.offer-card{transform:none}.hero-stage:hover>img{transform:scale(1.02)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal-ready .reveal{opacity:1;transform:none}}
+
+
+/* VEYLORA / SIGNATURE EDITION — original artwork, tactile depth, precise motion */
+:root{--paper:#f4f0e8;--cream:#e9e2d7;--ink:#211c17;--muted:#776e62;--red:#813e31;--gold:#b9966e;--line:rgba(33,28,23,.17);--ease:cubic-bezier(.2,.75,.2,1)}
+body{background:var(--paper);background-image:radial-gradient(ellipse at 10% 0%,#fffaf0 0,transparent 42%),radial-gradient(ellipse at 95% 35%,#e6ded1 0,transparent 34%)}
+.shell{width:min(1380px,calc(100% - 104px))}
+header{height:102px;position:relative;z-index:20}
+.logo{font-size:27px;letter-spacing:.2em}
+.logo:after{content:"HOSPITALITY STUDIO";display:block;font:7px var(--sans);letter-spacing:.26em;color:var(--muted);margin-top:3px}
+.nav{gap:32px}
+.nav a{position:relative}
+.nav a:not(.contact-link):after{content:"";position:absolute;left:0;bottom:-7px;width:0;height:1px;background:var(--red);transition:width .3s}
+.nav a:hover:after{width:100%}
+.nav .contact-link{border-color:#8a7c6c;padding:15px 19px;transition:all .3s}
+.nav .contact-link:hover{background:var(--ink);color:var(--paper);border-color:var(--ink);opacity:1}
+.hero{padding-top:84px;padding-bottom:84px}
+.hero-top{margin-bottom:34px}
+.kicker:before{content:"";display:inline-block;width:24px;height:1px;background:var(--red);vertical-align:middle;margin-right:12px}
+.hero h1{font-size:clamp(76px,10.4vw,154px);line-height:.83;letter-spacing:-.078em;max-width:1250px}
+.hero h1 em{display:inline-block;text-shadow:0 12px 34px #783d3220}
+.hero-bottom{margin-top:48px}
+.hero-copy{font-size:15px;line-height:1.9;max-width:470px}
+.button{position:relative;overflow:hidden;border:1px solid var(--red);padding:19px 23px;box-shadow:0 13px 28px #783d3226;transition:transform .35s var(--ease),box-shadow .35s,background .35s}
+.button:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 20%,#ffffff35 50%,transparent 80%);transform:translateX(-120%);transition:transform .65s}
+.button:hover:before{transform:translateX(120%)}
+.button:hover{transform:translateY(-4px);box-shadow:0 20px 38px #783d3238}
+.hero-stage{height:min(68vw,760px);min-height:510px;border-radius:3px;overflow:visible;background:#392b20;box-shadow:0 44px 100px #2c21182a;transform-style:preserve-3d;isolation:isolate}
+.hero-stage>img{border-radius:3px;object-fit:cover;filter:saturate(.8) contrast(1.08);transform:scale(1.015);transition:transform 1.1s var(--ease),filter 1s}
+.hero-stage:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#17130d6b,transparent 58%),linear-gradient(0deg,#17130d6b,transparent 45%);pointer-events:none}
+.hero-stage:after{content:"";position:absolute;inset:18px;border:1px solid #fff5;z-index:3;pointer-events:none}
+.hero-depth{inset:34px;z-index:4;border:1px solid #fff4;box-shadow:inset 0 0 100px #0002;transform:translateZ(24px)}
+.hero-float-top{top:58px;left:58px;padding:18px 22px;font-size:9px;letter-spacing:.22em;transform:translateZ(75px) rotate(-3deg);background:#1e1b16a8;border-color:#fff5}
+.hero-float-top span{font-size:24px;color:#d7b18d}
+.hero-float-bottom{right:60px;bottom:58px;padding:18px 22px;transform:translateZ(90px) rotate(2deg);font-size:9px;box-shadow:0 22px 50px #0005}
+.image-stamp{width:120px;height:120px;right:54px;top:52px;border:1px solid #fff9;outline:1px solid #ffffff70;outline-offset:6px;font-size:16px;transform:translateZ(110px) rotate(12deg);background:#ffffff16;backdrop-filter:blur(12px)}
+.image-caption{left:60px;bottom:58px;z-index:5;font-size:9px;letter-spacing:.2em}
+.intro{padding-top:160px;padding-bottom:160px;grid-template-columns:.7fr 1.3fr;gap:9vw}
+.section-tag{letter-spacing:.24em}
+.intro h2{font-size:clamp(45px,5.6vw,78px);line-height:1.04;max-width:900px}
+.intro-aside{font-size:13px;line-height:2;max-width:300px}
+.work{padding-top:140px;padding-bottom:150px}
+.section-heading{margin-bottom:65px}
+.section-heading h2{font-size:clamp(50px,6vw,82px);line-height:.98}
+.section-heading p{max-width:320px;font-size:13px;line-height:1.9}
+.case-grid{gap:42px}
+.case:nth-child(2){margin-top:150px}
+.case:first-child .case-photo{height:620px}
+.case:nth-child(2) .case-photo{height:490px}
+.case-photo{border-radius:2px;box-shadow:0 28px 65px #241b1429}
+.case-photo:before{z-index:1}
+.case-photo img{filter:saturate(.82) contrast(1.04);transition:transform 1.1s var(--ease),filter .8s}
+.case:hover .case-photo img{transform:scale(1.055);filter:saturate(1) contrast(1.05)}
+.case-meta{padding-top:20px;margin-top:17px}
+.case-name{font-size:30px}
+.case-type{letter-spacing:.16em}
+.concept-note{margin-top:36px;letter-spacing:.12em;font-size:9px}
+.services{padding:145px 0 155px;background:#201e19;position:relative;overflow:hidden}
+.services:before{content:"V";position:absolute;right:-.06em;top:-.45em;font:italic 56vw/1 var(--serif);color:#fff;opacity:.018;pointer-events:none}
+.services-head{margin-bottom:80px}
+.services h2{font-size:clamp(52px,6vw,86px)}
+.services-head p{font-size:13px;line-height:2}
+.service-row{grid-template-columns:80px 1fr 1.1fr 35px;padding:35px 0;position:relative;transition:padding .35s}
+.service-row:hover{padding-left:15px;padding-right:15px;background:#ffffff07}
+.service-row h3{font-size:31px}
+.service-row p{font-size:12px;line-height:1.9}
+.social-section{padding:145px 0 155px;background:#e6dfd4;position:relative;overflow:hidden}
+.social-section:before{content:"CAMPAIGN STUDIES";position:absolute;top:30px;right:-15px;font:italic clamp(45px,8vw,120px) var(--serif);color:#211c17;opacity:.045;white-space:nowrap}
+.social-grid{gap:34px;perspective:1800px}
+.social-card{aspect-ratio:4/5.2;padding:30px;box-shadow:0 35px 70px #211b1529;border-radius:2px;transition:transform .65s var(--ease),box-shadow .65s}
+.social-card:nth-child(1){transform:rotateY(9deg) rotateZ(-2deg) translateY(14px)}
+.social-card:nth-child(2){transform:translateY(-18px) rotateX(3deg)}
+.social-card:nth-child(3){transform:rotateY(-9deg) rotateZ(2deg) translateY(14px)}
+.social-card:hover{box-shadow:0 48px 90px #211b1540}
+.social-copy h3{font-size:clamp(42px,4.4vw,66px);line-height:.91}
+.social-copy p{font-size:11px;line-height:1.8}
+.social-brand,.social-foot{font-size:9px;letter-spacing:.18em}
+.social-dish{filter:drop-shadow(0 26px 28px #0007)}
+.social-plate{filter:drop-shadow(0 25px 25px #29251f35)}
+.social-pill{border-radius:50px;padding:6px 9px}
+.process{padding-top:150px;padding-bottom:155px}
+.process h2{font-size:clamp(50px,6vw,82px)}
+.process-grid{gap:0}
+.step{padding:30px 28px 0 0;min-height:250px;transition:transform .35s}
+.step:hover{transform:translateY(-8px)}
+.step h3{font-size:27px}
+.step p{font-size:12px;line-height:1.9}
+.offer{padding:140px 0;background:linear-gradient(135deg,#d9dbcf,#e9e5da 65%,#d6c8b6);position:relative;overflow:hidden}
+.offer:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #783d3220;border-radius:50%;right:-180px;top:-210px;box-shadow:0 0 0 35px #783d3207,0 0 0 70px #783d3205;pointer-events:none}
+.offer-grid{gap:9vw}
+.offer h2{font-size:clamp(52px,6.3vw,90px)}
+.offer-copy{font-size:14px;line-height:1.95}
+.offer-card{border:1px solid #fff;outline:1px solid #bdb2a1;outline-offset:8px;padding:42px 42px 36px;box-shadow:0 35px 80px #2822192b;transform:perspective(1300px) rotateY(-5deg) rotateX(2deg)}
+.offer-card:before{inset:12px;border-color:#783d3229}
+.offer-card h3{font-size:27px}
+.offer-card .price{font-size:64px}
+.offer-card ul{font-size:12px;line-height:2.3}
+.disclaimer{font-size:10px;line-height:1.8}
+.contact{padding-top:155px;padding-bottom:120px}
+.contact h2{font-size:clamp(60px,8vw,112px);line-height:.88}
+.contact-right p{font-size:14px;line-height:1.95}
+.footer{padding-top:34px;padding-bottom:42px}
+.footer .logo:after{display:none}
+.case-photo,.hero-stage,.offer-card,.social-card{transform-style:preserve-3d;backface-visibility:hidden}
+.reveal-ready .reveal{opacity:0;transform:translateY(36px) scale(.985);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal-ready .reveal.is-visible{opacity:1;transform:translateY(0) scale(1)}
+@media(max-width:760px){
+ .shell{width:calc(100% - 40px)}header{height:80px}.logo{font-size:22px}.nav{gap:12px}.nav a:not(.contact-link){display:none}
+ .hero{padding:62px 0 52px}.hero h1{font-size:clamp(68px,16vw,104px);line-height:.86}.hero-bottom{margin-top:32px}.hero-actions{gap:17px}
+ .hero-stage{height:560px;min-height:0;overflow:hidden}.hero-stage:after{inset:10px}.hero-depth{inset:20px}.hero-float-top{top:28px;left:26px}.hero-float-bottom{right:26px;bottom:30px}.image-stamp{width:86px;height:86px;right:28px;top:28px;font-size:12px}.image-caption{left:28px;bottom:30px;max-width:190px;line-height:1.6}
+ .intro{padding:95px 0;grid-template-columns:1fr;gap:28px}.intro h2{font-size:clamp(43px,11vw,60px)}
+ .work{padding:90px 0}.section-heading{margin-bottom:42px}.section-heading h2{font-size:clamp(48px,12vw,66px)}.case-grid{grid-template-columns:1fr;gap:48px}.case:nth-child(2){margin-top:0}.case:first-child .case-photo,.case:nth-child(2) .case-photo{height:440px}.case-name{font-size:25px}
+ .services{padding:95px 0}.services-head{grid-template-columns:1fr;gap:22px;margin-bottom:45px}.services h2{font-size:clamp(48px,12vw,66px)}.service-row{grid-template-columns:38px 1fr 20px;gap:12px;padding:25px 0}.service-row h3{font-size:23px}.service-row p{grid-column:2;margin:0}.service-arrow{grid-column:3;grid-row:1}
+ .social-section{padding:95px 0}.social-grid{grid-template-columns:1fr;max-width:390px;margin:auto;gap:36px}.social-card:nth-child(n){transform:none}.social-card{aspect-ratio:4/5;padding:28px}.social-copy h3{font-size:58px}
+ .process{padding:95px 0}.process-grid{grid-template-columns:1fr 1fr;row-gap:30px}.step{min-height:220px;padding:20px 15px 0 0}.step+.step{padding-left:15px}.step h3{font-size:22px}
+ .offer{padding:95px 0}.offer-grid{grid-template-columns:1fr;gap:42px}.offer h2{font-size:clamp(48px,12vw,68px)}.offer-card{transform:none;padding:32px 26px}.offer-card .price{font-size:56px}
+ .contact{padding:95px 0 80px}.contact-inner{grid-template-columns:1fr;gap:30px}.contact h2{font-size:clamp(57px,14vw,82px)}.footer{gap:15px;flex-wrap:wrap}.footer>span:nth-child(2){display:none}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal-ready .reveal{opacity:1;transform:none}}
+
+.proof-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:10px}
+.proof-strip>div{padding:25px 28px 26px 0;display:grid;grid-template-columns:35px 1fr;column-gap:12px;align-items:center}
+.proof-strip>div+div{border-left:1px solid var(--line);padding-left:28px}
+.proof-number{grid-row:1/3;color:var(--red);font:italic 16px var(--serif)}
+.proof-strip strong{font:500 16px var(--serif)}
+.proof-strip small{font:10px/1.6 var(--sans);color:var(--muted);margin-top:5px}
+@media(max-width:760px){.proof-strip{grid-template-columns:1fr;margin-top:0}.proof-strip>div{padding:18px 0}.proof-strip>div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}}
+</style>
+</head>
+<body>
+<header class="shell"><a class="logo" href="#">VEY<span>LORA</span>.</a><nav class="nav" aria-label="Main navigation"><a href="#work">Selected work</a><a href="#services">What we do</a><a href="#social">Social</a><a href="#process">Approach</a><a class="contact-link" href="#contact">Start a conversation ↗</a></nav></header>
+<main>
+<section class="shell hero">
+ <div class="hero-top"><span class="kicker">Independent hospitality · Digital studio</span><span class="hero-index">EST. FOR THE CURIOUS — 001</span></div>
+ <h1>Good places<br>deserve to be<br><em>found.</em></h1>
+ <div class="hero-bottom"><p class="hero-copy">Veylora creates distinctive digital homes for independent restaurants — thoughtful websites that capture the feeling of being there, before a guest ever walks through the door.</p><div class="hero-actions"><a class="button" href="#contact">Discuss your website <span>↗</span></a><a class="text-link" href="#work">Explore our work</a></div></div>
+</section>
+<section class="shell hero-image hero-stage" aria-label="Restaurant atmosphere"><div class="hero-depth" aria-hidden="true"></div><div class="hero-float hero-float-top">A GOOD EVENING<br>STARTS HERE <span>✳</span></div><div class="hero-float hero-float-bottom"><span class="float-dot"></span><span>THOUGHTFULLY MADE<br>FOR HOSPITALITY</span><b>01 / 03</b></div><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDEwNTAiPgo8ZGVmcz4KIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzIxMWQxOSIvPjxzdG9wIG9mZnNldD0iLjQ4IiBzdG9wLWNvbG9yPSIjNWI0MDMxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYjE4YTY1Ii8+PC9saW5lYXJHcmFkaWVudD4KIDxsaW5lYXJHcmFkaWVudCBpZD0id2luZG93IiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNkOWI5OGMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3MTUwM2EiLz48L2xpbmVhckdyYWRpZW50PgogPGxpbmVhckdyYWRpZW50IGlkPSJ0YWJsZSIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjYTc3YjU2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM2IyOTIwIi8+PC9saW5lYXJHcmFkaWVudD4KIDxyYWRpYWxHcmFkaWVudCBpZD0iZ2xvdyI+PHN0b3Agc3RvcC1jb2xvcj0iI2Y0ZDdhMSIgc3RvcC1vcGFjaXR5PSIuNzUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmNGQ3YTEiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+CiA8ZmlsdGVyIGlkPSJibHVyIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIzMiIvPjwvZmlsdGVyPgogPGZpbHRlciBpZD0ic2hhZG93Ij48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIxOCIvPjwvZmlsdGVyPgo8L2RlZnM+CjxyZWN0IHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjEwNTAiIGZpbGw9InVybCgjYmcpIi8+CjxjaXJjbGUgY3g9IjExMjAiIGN5PSIzMDAiIHI9IjQyMCIgZmlsbD0idXJsKCNnbG93KSIgZmlsdGVyPSJ1cmwoI2JsdXIpIi8+CjxwYXRoIGQ9Ik0wIDBoMTYwMHYxNDBIMHoiIGZpbGw9IiMxNzE1MTIiIG9wYWNpdHk9Ii43Ii8+CjxwYXRoIGQ9Ik05MCAxMjBoNTcwdjU5MEg5MHoiIGZpbGw9IiMxNzE1MTIiIHN0cm9rZT0iI2I4OWE3NSIgc3Ryb2tlLXdpZHRoPSIxNSIvPgo8cGF0aCBkPSJNMTE1IDE0NWg1MjB2NTQwSDExNXoiIGZpbGw9InVybCgjd2luZG93KSIvPgo8cGF0aCBkPSJNMzc1IDE0NXY1NDBNMTE1IDQyMGg1MjAiIHN0cm9rZT0iIzMwMjYxZSIgc3Ryb2tlLXdpZHRoPSIxOCIvPgo8cGF0aCBkPSJNMTE1IDUzMHExMjAtMTYwIDI1MC0zMHQyNzAtMjB2MjA1SDExNXoiIGZpbGw9IiM0MDUxM2UiIG9wYWNpdHk9Ii44Ii8+CjxwYXRoIGQ9Ik0xMTUgNTg1cTE1MC0xMjAgMjcwLTEwdDI1MC0xMHYxMjBIMTE1eiIgZmlsbD0iIzI2MzcyYyIvPgo8ZyBvcGFjaXR5PSIuNzUiIGZpbGw9IiNkMmI1OGMiPjxjaXJjbGUgY3g9Ijg0MCIgY3k9IjE4MCIgcj0iOCIvPjxjaXJjbGUgY3g9IjkzMCIgY3k9IjIyMCIgcj0iNSIvPjxjaXJjbGUgY3g9IjE0MjAiIGN5PSIxNjAiIHI9IjciLz48Y2lyY2xlIGN4PSIxMzIwIiBjeT0iMzUwIiByPSI0Ii8+PC9nPgo8ZyBzdHJva2U9IiNkMGIxOGIiIHN0cm9rZS13aWR0aD0iNCIgb3BhY2l0eT0iLjY1Ij48cGF0aCBkPSJNNzgwIDB2MTUwTTcyMCAxNTBoMTIwIi8+PHBhdGggZD0iTTEzMDAgMHYxOTBNMTIzMCAxOTBoMTQwIi8+PC9nPgo8ZWxsaXBzZSBjeD0iMTAzMCIgY3k9Ijg3MCIgcng9IjcwMCIgcnk9IjEyMCIgZmlsbD0iIzEwMGQwYiIgb3BhY2l0eT0iLjUiIGZpbHRlcj0idXJsKCNzaGFkb3cpIi8+CjxwYXRoIGQ9Ik0wIDcyMHEzNjAtODAgNzYwIDEwdDg0MC0yMHYzNDBIMHoiIGZpbGw9IiMyMTFiMTciLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODIwIDYwMCkiPgogPHBhdGggZD0iTS0yNjAgMTIwaDUyMGwtNjUgNjBoLTM5MHoiIGZpbGw9IiMxNzEzMTAiLz4KIDxwYXRoIGQ9Ik0tMjMwIDgwaDQ2MGwtMzUgNzBoLTM5MHoiIGZpbGw9InVybCgjdGFibGUpIi8+CiA8ZWxsaXBzZSBjeD0iMCIgY3k9Ijc1IiByeD0iMjA1IiByeT0iNTAiIGZpbGw9IiNlMWQxYjYiLz4KIDxlbGxpcHNlIGN4PSIwIiBjeT0iNjgiIHJ4PSIxNzUiIHJ5PSIzOCIgZmlsbD0iI2YyZThkNiIvPgogPGVsbGlwc2UgY3g9IjAiIGN5PSI2OCIgcng9IjEzNSIgcnk9IjI3IiBmaWxsPSIjNjg3MzRjIi8+CiA8cGF0aCBkPSJNLTExMCA2OHE2MC01NSAxMTUtNHQxMDAgMXEtNzAgNjAtMjE1IDMiIGZpbGw9IiNiNjZiNDMiLz4KIDxjaXJjbGUgY3g9Ii0zNSIgY3k9IjU1IiByPSIyNSIgZmlsbD0iI2Q2YTU2ZCIvPjxjaXJjbGUgY3g9IjcwIiBjeT0iNzgiIHI9IjE5IiBmaWxsPSIjZTFjNThkIi8+CiA8cGF0aCBkPSJNLTIwIDQ4cTQwLTY1IDgwLTIwIiBzdHJva2U9IiM2MTc2NGEiIHN0cm9rZS13aWR0aD0iMTIiIGZpbGw9Im5vbmUiLz4KIDxwYXRoIGQ9Ik0tMTQwIDEwdi0xMTBxMC0xOCAxOC0xOHQxOCAxOFYxMCIgZmlsbD0iI2YxZGZiOCIgb3BhY2l0eT0iLjg1Ii8+CiA8cGF0aCBkPSJNMTI1IDIwdi0xMTVxMC0xOCAxOC0xOHQxOCAxOFYyMCIgZmlsbD0iI2YxZGZiOCIgb3BhY2l0eT0iLjg1Ii8+CjwvZz4KPGcgZmlsbD0iIzIxMTkxNCI+PHBhdGggZD0iTTMzMCA3NjBxLTExMC0xMzAtNTUtMjcwIDcwIDQ1IDg1IDE2MCAxNS0xNzAgMTEwLTIyMCAzNSAxNTUtMzUgMjcweiIvPjxwYXRoIGQ9Ik0xNDAwIDgwMHEtMTAwLTE2MC0yNS0yODAgNzAgNjUgNjUgMTgwIDUwLTEzMCAxNDAtMTUwIDUgMTUwLTgwIDI2MHoiLz48L2c+CjxyZWN0IHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjEwNTAiIGZpbGw9IiMxYzE3MTIiIG9wYWNpdHk9Ii4xMiIvPgo8L3N2Zz4=" alt="Atmospheric fine dining restaurant with warm lighting and beautifully set tables"><div class="image-stamp">Made for<br>good taste<br>✳</div><span class="image-caption">A digital first impression should feel like the real thing.</span></section>
+<section class="shell proof-strip" aria-label="Veylora principles">
+ <div><span class="proof-number">01</span><strong>Designed around your place</strong><small>No one-size-fits-all restaurant template.</small></div>
+ <div><span class="proof-number">02</span><strong>Built for the phone first</strong><small>Guests can find the essentials quickly.</small></div>
+ <div><span class="proof-number">03</span><strong>Clear from first click</strong><small>Menu, hours, location and next step.</small></div>
+</section>
+<section class="shell intro"><div><div class="section-tag">01 / The point of view</div><p class="intro-aside">Not another template. Not another forgettable page. A considered online presence, shaped around what makes your place worth visiting.</p></div><h2>Your website is part of the experience. It should have the same <em>care, character and appetite</em> as the place itself.</h2></section>
+<section class="shell work" id="work"><div class="section-heading"><div><div class="section-tag">02 / Visual explorations</div><h2>Different tables.<br>Different stories.</h2></div><p>We build around the atmosphere of each restaurant — never forcing the same look onto every place.</p></div><div class="case-grid">
+ <article class="case"><div class="case-photo case-depth"><span class="case-overline">ATMOSPHERE / 01</span><span class="case-corner">↗</span><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDAwIDExMDAiPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2M2YTk4NyIvPjxzdG9wIG9mZnNldD0iLjUiIHN0b3AtY29sb3I9IiM3NjUzM2YiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyYjI5MjIiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iYiIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZDhjN2FhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjODg3MzVjIi8+PC9saW5lYXJHcmFkaWVudD48ZmlsdGVyIGlkPSJzIj48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIyMCIvPjwvZmlsdGVyPjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjE0MDAiIGhlaWdodD0iMTEwMCIgZmlsbD0idXJsKCNhKSIvPjxwYXRoIGQ9Ik0wIDBoMTQwMHYxODBIMHoiIGZpbGw9IiMyODI1MWYiLz4KPGcgZmlsbD0iI2U1ZDRiNyIgb3BhY2l0eT0iLjEyIj48cGF0aCBkPSJNMTAwIDE4MGgzNjB2NDkwSDEwMHoiLz48cGF0aCBkPSJNNTIwIDE4MGgzNjB2NDkwSDUyMHoiLz48cGF0aCBkPSJNOTQwIDE4MGgzNjB2NDkwSDk0MHoiLz48L2c+CjxnIHN0cm9rZT0iI2Q4YzVhNyIgc3Ryb2tlLXdpZHRoPSIxOCIgb3BhY2l0eT0iLjU1Ij48cGF0aCBkPSJNMTAwIDE4MHY0OTBNNDYwIDE4MHY0OTBNNTIwIDE4MHY0OTBNODgwIDE4MHY0OTBNOTQwIDE4MHY0OTBNMTMwMCAxODB2NDkwIi8+PC9nPgo8ZyBmaWxsPSIjZjRkN2EzIiBvcGFjaXR5PSIuNzUiPjxjaXJjbGUgY3g9IjI4MCIgY3k9IjExNSIgcj0iNDQiLz48Y2lyY2xlIGN4PSI3MDAiIGN5PSIxMTUiIHI9IjQ0Ii8+PGNpcmNsZSBjeD0iMTEyMCIgY3k9IjExNSIgcj0iNDQiLz48L2c+CjxwYXRoIGQ9Ik0wIDcwMGgxNDAwdjQwMEgweiIgZmlsbD0iIzJhMjExYiIvPgo8ZWxsaXBzZSBjeD0iNzEwIiBjeT0iODM1IiByeD0iNTcwIiByeT0iOTAiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4zIiBmaWx0ZXI9InVybCgjcykiLz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzAwIDY2MCkiPjxwYXRoIGQ9Ik0tMzcwIDE2MGg3NDBsLTUwIDcwaC02NDB6IiBmaWxsPSIjMjAxODEyIi8+PHBhdGggZD0iTS0zNTAgODBoNzAwdjEwMGgtNzAweiIgZmlsbD0idXJsKCNiKSIvPjxlbGxpcHNlIGN5PSI2NSIgcng9IjM0MCIgcnk9Ijk1IiBmaWxsPSIjZWVlNGQyIi8+PGVsbGlwc2UgY3k9IjUyIiByeD0iMjk1IiByeT0iNzIiIGZpbGw9IiNkNWMzYTUiLz48ZWxsaXBzZSBjeT0iNDgiIHJ4PSIyNDUiIHJ5PSI1NiIgZmlsbD0iIzdjOGE1ZSIvPjxwYXRoIGQ9Ik0tMTUwIDQycTEyMC0xMDAgMjQwIDB0MTUwIDEwcS0xNzAgMTAwLTM5MC0xMCIgZmlsbD0iI2IzNWUzYyIvPjxjaXJjbGUgY3g9Ii03MCIgY3k9IjI1IiByPSI0MCIgZmlsbD0iI2UwYjQ2ZCIvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjY1IiByPSIzMiIgZmlsbD0iI2YwZDZhNSIvPjxwYXRoIGQ9Ik0tNDAgNXEyMC0xMDAgOTAtNzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM0NGIzMiIgc3Ryb2tlLXdpZHRoPSIyMCIvPjwvZz4KPGcgZmlsbD0iIzRiNTk0MCI+PHBhdGggZD0iTTcwIDgwMHEtMzAtMjIwIDExMC0zMzAgODAgMTcwIDEwIDMzMHoiLz48cGF0aCBkPSJNMTI4MCA4MDBxLTEwLTI0MC0xNDAtMzMwLTgwIDE4MC01IDMzMHoiLz48L2c+CjxyZWN0IHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjExMDAiIGZpbGw9IiMyNjFjMTQiIG9wYWNpdHk9Ii4xMiIvPjwvc3ZnPg==" alt="Warm restaurant interior with intimate tables"></div><div class="case-meta"><span class="case-name">The neighbourhood table</span><span class="case-type">Concept direction / 01</span></div></article>
+ <article class="case"><div class="case-photo case-depth"><span class="case-overline">IDENTITY / 02</span><span class="case-corner">↗</span><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNDAwIDEwMDAiPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNlNmQ2YmQiLz48c3RvcCBvZmZzZXQ9Ii41NSIgc3RvcC1jb2xvcj0iI2I2OGY2YiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzRhM2MzMSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJwbGF0ZSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZhZjRlOSIvPjxzdG9wIG9mZnNldD0iLjcyIiBzdG9wLWNvbG9yPSIjZGVkMWJhIi8+PHN0b3Agb2Zmc2V0PSIuNzYiIHN0b3AtY29sb3I9IiM5YjhiNzQiLz48c3RvcCBvZmZzZXQ9Ii44IiBzdG9wLWNvbG9yPSIjZWVlNWQ1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU5NjgwIi8+PC9yYWRpYWxHcmFkaWVudD48ZmlsdGVyIGlkPSJzaGFkb3ciPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjI0Ii8+PC9maWx0ZXI+PC9kZWZzPgo8cmVjdCB3aWR0aD0iMTQwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSJ1cmwoI2JnKSIvPgo8cGF0aCBkPSJNMCAwaDE0MDB2MTAwSDB6IiBmaWxsPSIjMzAyNzFmIiBvcGFjaXR5PSIuMjUiLz4KPGcgb3BhY2l0eT0iLjM1IiBzdHJva2U9IiNmZmYxZDciIHN0cm9rZS13aWR0aD0iMyI+PHBhdGggZD0iTTAgMTcwaDE0MDBNMCA4MjBoMTQwME0xODAgMHYxMDAwTTEyMjAgMHYxMDAwIi8+PC9nPgo8ZWxsaXBzZSBjeD0iNjkwIiBjeT0iNTUwIiByeD0iNDgwIiByeT0iMzYwIiBmaWxsPSIjMjExODExIiBvcGFjaXR5PSIuMjgiIGZpbHRlcj0idXJsKCNzaGFkb3cpIi8+CjxjaXJjbGUgY3g9IjY5MCIgY3k9IjUwMCIgcj0iMzYwIiBmaWxsPSJ1cmwoI3BsYXRlKSIvPgo8Y2lyY2xlIGN4PSI2OTAiIGN5PSI1MDAiIHI9IjI1MCIgZmlsbD0iIzZmN2I1MiIvPgo8cGF0aCBkPSJNNDc1IDQ5NXExMjAtMjEwIDI2MC0zMHQxOTAgMTBxLTkwIDI1MC00NTAgMjAiIGZpbGw9IiNiZDZiNDAiLz4KPGcgZmlsbD0iI2YwYzk4NyI+PGNpcmNsZSBjeD0iNTYwIiBjeT0iNDQwIiByPSI0MiIvPjxjaXJjbGUgY3g9IjcwMCIgY3k9IjU5MCIgcj0iMzQiLz48Y2lyY2xlIGN4PSI4MzAiIGN5PSI0MzUiIHI9IjM4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iMzkwIiByPSIyMCIvPjwvZz4KPGcgZmlsbD0iIzNlNTEzNyI+PHBhdGggZD0iTTUzMCA1NTBxLTEwMC0xNDAgMTUtMjEwIDgwIDExNS0xNSAyMTB6Ii8+PHBhdGggZD0iTTc4MCA1ODBxMTAtMTgwIDE0MC0xNTAtMTAgMTMwLTE0MCAxNTB6Ii8+PHBhdGggZD0iTTY1MCA2NTBxLTUwLTE1MCA0MC0xNzAgNjUgMTEwLTQwIDE3MHoiLz48L2c+CjxnIGZpbGw9IiM4ZDNmMzAiPjxjaXJjbGUgY3g9IjYwMCIgY3k9IjUxMCIgcj0iMjIiLz48Y2lyY2xlIGN4PSI3NjAiIGN5PSI0NjAiIHI9IjE4Ii8+PGNpcmNsZSBjeD0iNzEwIiBjeT0iNTQwIiByPSIxNyIvPjxjaXJjbGUgY3g9Ijg2MCIgY3k9IjUyMCIgcj0iMTUiLz48L2c+CjxwYXRoIGQ9Ik0wIDkwMHEzMDAtMTIwIDcwMC0zMHQ3MDAtMjB2MTUwSDB6IiBmaWxsPSIjMzAyNTFkIiBvcGFjaXR5PSIuNDUiLz4KPHJlY3Qgd2lkdGg9IjE0MDAiIGhlaWdodD0iMTAwMCIgZmlsbD0iIzM4MjkxZSIgb3BhY2l0eT0iLjA3Ii8+PC9zdmc+" alt="Contemporary restaurant dining room"></div><div class="case-meta"><span class="case-name">A room of its own</span><span class="case-type">Concept direction / 02</span></div></article>
+ </div><p class="concept-note">IMAGE AND DESIGN STUDIES — CONCEPT WORK, NOT CLIENT COMMISSIONS.</p></section>
+<section class="services" id="services"><div class="shell"><div class="services-head"><div><div class="section-tag" style="color:#c7a99a">03 / What we make</div><h2>The essentials,<br>beautifully considered.</h2></div><p>Your guests should find the menu, hours, location and booking path without hunting. We bring those essentials into one distinctive, mobile-first experience that makes choosing your restaurant feel easy.</p></div><div class="service-list">
+ <article class="service-row"><span class="service-no">01</span><h3>Digital presence</h3><p>A responsive restaurant website with a clear story, strong imagery and a distinctive visual identity.</p><span class="service-arrow">↗</span></article>
+ <article class="service-row"><span class="service-no">02</span><h3>Menu &amp; details</h3><p>Readable menu presentation, hours, location, contact information and links to reservations.</p><span class="service-arrow">↗</span></article>
+ <article class="service-row"><span class="service-no">03</span><h3>Guest connection</h3><p>Helpful calls to action, social content and thoughtful review-response drafts in your voice.</p><span class="service-arrow">↗</span></article>
+ </div></div></section>
+
+<section class="social-section" id="social"><div class="shell"><div class="section-heading"><div><div class="section-tag">04 / Social direction</div><h2>Made to stop<br>the scroll.</h2></div><p>Three sample campaign directions showing how a restaurant can keep its digital presence consistent — from a weekend feature to a menu update and a reservation push.</p></div><div class="social-grid">
+ <article class="social-card social-dark"><div class="social-brand">VEY<span>LORA</span> / SOCIAL STUDY <span class="social-pill">POST 01</span></div><div class="social-dish dish-one"></div><div class="social-copy"><span>THE WEEKEND TABLE</span><h3>Gather<br>around.</h3><p>A little more time. A little more taste.</p></div><div class="social-foot"><span>YOUR RESTAURANT</span><span>01 / 03</span></div></article>
+ <article class="social-card social-light"><div class="social-brand">MENU NOTE <span>— 02</span> <span class="social-pill">POST 02</span></div><div class="social-copy"><span>FRESH FROM THE KITCHEN</span><h3>Seasonal.<br>Simple.<br><em>Beautiful.</em></h3><p>Tonight's menu, made with what's good right now.</p></div><div class="social-plate"><span>✳</span></div><div class="social-foot"><span>WEEKLY SPECIAL</span><span>02 / 03</span></div></article>
+ <article class="social-card social-red"><div class="social-brand">A TABLE FOR YOU <span class="social-pill">POST 03</span></div><div class="social-copy"><span>NOW TAKING BOOKINGS</span><h3>Your seat<br>is waiting.</h3><p>Make a night of it. Reserve your table.</p><a>BOOK A TABLE ↗</a></div><div class="social-orbit"></div><div class="social-foot"><span>RESERVATIONS</span><span>03 / 03</span></div></article>
+ </div><p class="concept-note">SOCIAL MEDIA CONCEPT TEMPLATES — SAMPLE CREATIVE, NOT CLIENT CAMPAIGNS.</p></div></section>
+
+<section class="shell process" id="process"><div class="process-top"><div><div class="section-tag">05 / A clear process</div><h2>Good work. No mystery.</h2></div></div><div class="process-grid">
+ <article class="step"><span class="step-num">01 — Discover</span><h3>We listen first.</h3><p>We learn what makes your restaurant special, what guests need and what the website should achieve.</p></article>
+ <article class="step"><span class="step-num">02 — Design</span><h3>We find the feeling.</h3><p>We shape the structure, imagery and language around your restaurant's personality.</p></article>
+ <article class="step"><span class="step-num">03 — Refine</span><h3>We get it right.</h3><p>You review the draft, give feedback and approve the final details before launch.</p></article>
+ <article class="step"><span class="step-num">04 — Launch</span><h3>Ready for guests.</h3><p>We prepare your approved site for publishing on an agreed platform and hand it over.</p></article>
+ </div></section>
+<section class="offer"><div class="shell offer-grid"><div><div class="section-tag">06 / Founding client offer</div><h2>A more considered<br>online presence.<br><em>A clear place to start.</em></h2><p class="offer-copy">A focused first website for an independent restaurant that wants to look more polished online. Every project begins with a conversation and a confirmed scope — no surprises.</p></div>
+ <aside class="offer-card"><div class="offer-card-top"><h3>Restaurant starter</h3><span class="section-tag">01 / package</span></div><div class="price">$250 <span>introductory project price</span></div><ul><li>Custom-styled, one-page responsive website</li><li>Restaurant story and menu section</li><li>Hours, location and contact details</li><li>Call and reservation links</li><li>One feedback and refinement round</li><li>Launch-ready files and handoff guidance</li></ul><a class="button" href="#contact">Enquire about a project <span>↗</span></a><p class="disclaimer">Domain, hosting, paid booking integrations, photography and ongoing maintenance are not included. Final deliverables and timing are agreed in writing before payment.</p></aside></div></section>
+<section class="shell contact" id="contact"><div class="contact-inner"><div><div class="section-tag">07 / Start a conversation</div><h2>Let's make your<br>place <em>impossible to miss.</em></h2></div><div class="contact-right"><p>Have a restaurant in mind? Tell us what you are building, refreshing or ready to share with the world.</p><a class="button" href="mailto:YOUR-EMAIL@example.com?subject=Veylora%20restaurant%20website%20enquiry">Email the studio <span>↗</span></a></div></div></section>
+</main>
+<footer class="shell footer"><a class="logo" href="#">VEY<span>LORA</span>.</a><span>Independent hospitality digital studio</span><span>© <span id="year"></span> Veylora</span></footer>
+
+<script>
+(function(){
+ const year=document.getElementById('year'); if(year) year.textContent=new Date().getFullYear();
+
+ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+ if(!reduce&&fine){
+   const stage=document.querySelector('.hero-stage');
+   document.querySelectorAll('.social-card').forEach(function(card){
+     card.addEventListener('pointermove',function(e){
+       const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+       card.style.transform='perspective(1100px) rotateY('+(x*11)+'deg) rotateX('+(-y*9)+'deg) translateY(-9px) scale(1.015)';
+     });
+     card.addEventListener('pointerleave',function(){card.style.transform='';});
+   });
+   if(stage){
+     stage.addEventListener('pointermove',function(e){
+       const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+       stage.style.transform='perspective(1600px) rotateY('+(x*2.5)+'deg) rotateX('+(-y*2.2)+'deg) translateY(-3px)';
+       const img=stage.querySelector('img');if(img)img.style.transform='scale(1.07) translate3d('+(x*-12)+'px,'+(y*-10)+'px,-18px)';
+     });
+     stage.addEventListener('pointerleave',function(){stage.style.transform='';const img=stage.querySelector('img');if(img)img.style.transform='';});
+   }
+   document.querySelectorAll('.case-depth,.offer-card').forEach(function(card){
+     card.addEventListener('pointermove',function(e){
+       const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+       card.style.transform='perspective(1100px) rotateY('+(x*4)+'deg) rotateX('+(-y*3)+'deg) translateY(-5px)';
+     });
+     card.addEventListener('pointerleave',function(){card.style.transform='';});
+   });
+ }
+ if(!reduce&&'IntersectionObserver' in window){
+   document.body.classList.add('reveal-ready');
+   const targets=document.querySelectorAll('.intro,.case,.service-row,.step,.offer-card,.social-card,.contact-inner');
+   targets.forEach(function(el){el.classList.add('reveal');});
+   const observer=new IntersectionObserver(function(entries){
+     entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}});
+   },{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+   targets.forEach(function(el){observer.observe(el);});
+ }
+})();
+</script>
+
+</body></html>
